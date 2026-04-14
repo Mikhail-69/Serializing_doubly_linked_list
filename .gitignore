@@ -1,0 +1,14 @@
+# Временные файлы Visual Studio
+.vs/
+*.ipch
+*.suo
+*.user
+*.cache
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.exe
+*.dll
+*.pdb
